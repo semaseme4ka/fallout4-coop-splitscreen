@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#58a6ff"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="600" fill="#0d1117"/>
+  <text x="40" y="52" fill="#e6edf3" font-size="30" font-weight="700">Fallout 4 — co-op / split screen on one PC</text>
+  <text x="40" y="82" fill="#8b949e" font-size="18">F4Multiplayer 0.32.1 · Sandboxie-Plus · ProtoInput Focus hook</text>
+
+  <!-- HOST -->
+  <rect x="40" y="120" width="480" height="290" rx="14" fill="#161b22" stroke="#3fb950" stroke-width="2"/>
+  <text x="64" y="158" fill="#3fb950" font-size="22" font-weight="700">HOST — normal process</text>
+  <text x="64" y="200" fill="#e6edf3" font-size="18">f4se_loader.exe → Fallout 4 1.11.240</text>
+  <text x="64" y="234" fill="#e6edf3" font-size="18">bHost = true · sTransport = enet</text>
+  <text x="64" y="268" fill="#e6edf3" font-size="18">Hosts on UDP 7779</text>
+  <text x="64" y="302" fill="#e6edf3" font-size="18">ProtoInput Focus hook injected</text>
+  <text x="64" y="330" fill="#8b949e" font-size="16">→ GetForegroundWindow returns its own window</text>
+  <text x="64" y="358" fill="#8b949e" font-size="16">→ the mod's input gate stays open</text>
+  <text x="64" y="390" fill="#8b949e" font-size="16">Documents/AppData → Player1</text>
+
+  <!-- JOINER -->
+  <rect x="680" y="120" width="480" height="290" rx="14" fill="#161b22" stroke="#d29922" stroke-width="2"/>
+  <text x="704" y="158" fill="#d29922" font-size="22" font-weight="700">JOINER — inside Sandboxie</text>
+  <text x="704" y="200" fill="#e6edf3" font-size="18">Start.exe /box:DefaultBox → f4se_loader.exe</text>
+  <text x="704" y="234" fill="#e6edf3" font-size="18">bHost = false · sServerAddress = 127.0.0.1:7779</text>
+  <text x="704" y="268" fill="#e6edf3" font-size="18">No ProtoInput hook inside the sandbox</text>
+  <text x="704" y="296" fill="#8b949e" font-size="16">(injecting it there crashes the game)</text>
+  <text x="704" y="330" fill="#e6edf3" font-size="18">Gets input while its window is focused</text>
+  <text x="704" y="390" fill="#8b949e" font-size="16">Documents/AppData → Player2 (sandboxed)</text>
+
+  <!-- LINK -->
+  <line x1="520" y1="265" x2="680" y2="265" stroke="#58a6ff" stroke-width="3" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <rect x="536" y="220" width="128" height="30" rx="6" fill="#0d1117"/>
+  <text x="600" y="241" fill="#58a6ff" font-size="16" text-anchor="middle">UDP 127.0.0.1:7779</text>
+
+  <!-- LAUNCHER -->
+  <rect x="40" y="440" width="1120" height="120" rx="14" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <text x="64" y="476" fill="#e6edf3" font-size="18" font-weight="700">Start-Fallout4Coop.ps1 (one double-click)</text>
+  <text x="64" y="506" fill="#8b949e" font-size="16">Before each start: rewrites F4Multiplayer.ini (host config → joiner config), points Documents + USERPROFILE/APPDATA/LOCALAPPDATA at Player1/Player2.</text>
+  <text x="64" y="532" fill="#8b949e" font-size="16">Waits for “Game data ready”, then injects the Focus hook into the host only (RemoteLoadLibraryInjectRuntime → SetupState → InstallHook(10)).</text>
+</svg>
