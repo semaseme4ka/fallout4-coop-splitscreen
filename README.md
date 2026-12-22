@@ -13,6 +13,12 @@ Address Library 1.11.240, F4Multiplayer 0.32.1, Sandboxie-Plus 1.19.2, два м
 
 ---
 
+## Скриншот
+
+![Fallout 4 кооп на одном ПК — два окна, горизонтальный split](docs/screenshot-horizontal-split.png)
+
+*Горизонтальный split: два окна Fallout 4 на одном экране (по 1536×432).*
+
 ## Схема
 
 ![Как работает метод: хост в обычном процессе с Focus-хуком, joiner в Sandboxie, связь по UDP 127.0.0.1:7779](docs/architecture.svg)
