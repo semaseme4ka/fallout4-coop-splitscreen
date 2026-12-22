@@ -1,5 +1,8 @@
 # Fallout 4 — кооп / split screen на одном ПК: F4Multiplayer + Sandboxie + ProtoInput Focus
 
+[Русский](README.md) | [English](README.en.md)
+
+
 Метод запуска **двух экземпляров Fallout 4 на одном компьютере** с модом
 [F4Multiplayer](https://github.com/Jolley71717/F4Multiplayer) 0.32.1 (кооп ←→ через
 UDP `127.0.0.1:7779`). Nucleus Co-op не нужен (от него берутся только файлы ProtoInput).
