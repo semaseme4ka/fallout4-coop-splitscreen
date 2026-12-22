@@ -1,4 +1,4 @@
-# Fallout 4 — кооп на одном ПК: F4Multiplayer + Sandboxie + ProtoInput Focus
+# Fallout 4 — кооп / split screen на одном ПК: F4Multiplayer + Sandboxie + ProtoInput Focus
 
 Метод запуска **двух экземпляров Fallout 4 на одном компьютере** с модом
 [F4Multiplayer](https://github.com/Jolley71717/F4Multiplayer) 0.32.1 (кооп ←→ через
