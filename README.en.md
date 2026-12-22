@@ -12,6 +12,12 @@ F4Multiplayer 0.32.1, Sandboxie-Plus 1.19.2, two monitors
 
 ---
 
+## Screenshot
+
+![Fallout 4 co-op on one PC — two windows, horizontal split](docs/screenshot-horizontal-split.png)
+
+*Horizontal split: two Fallout 4 windows on one screen (1536×432 each).*
+
 ## Diagram
 
 ![How it works: the host is a normal process with the Focus hook, the joiner runs in Sandboxie, linked by UDP 127.0.0.1:7779](docs/architecture.svg)
