@@ -12,6 +12,10 @@ F4Multiplayer 0.32.1, Sandboxie-Plus 1.19.2, two monitors
 
 ---
 
+## Diagram
+
+![How it works: the host is a normal process with the Focus hook, the joiner runs in Sandboxie, linked by UDP 127.0.0.1:7779](docs/architecture.svg)
+
 ## 1. What you need to install
 
 1. **Fallout 4 1.11.240** — exactly this version: the mod checks the game version on start-up.
